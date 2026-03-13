@@ -12,6 +12,18 @@ ClipsBox Pro is a powerful, lightweight, and highly customizable clipboard manag
 Have a feature request or found a bug? We'd love to hear from you!
 Please open an issue in the **[Issues](../../issues)** tab, and we will look into it as soon as possible.
 
+
+## 👨‍💻 About the Developer & Company
+
+** JungKeil ( Young-Hoon Jung )** > *"Stay curious about the world!!"*
+
+- ✉️ **Email:** [ceo@pqinet.com](mailto:ceo@pqinet.com) / [jungkeil@gmail.com](mailto:jungkeil@gmail.com)
+- 🌐 **Web:** [www.pqinet.com](http://www.pqinet.com) / [www.dookupsam.com](http://www.dookupsam.com)
+- 🌐 **Personal Web** [www.jungkeil.com](http://www.jungkeil.com)
+- 📍 1530 Belmont Ave, APT 517, Seattle, WA 98122, United States
+- 📍 **HQ:** B-1307, 168, Gasan digital 1-ro, Geumcheon-gu, Seoul, Republic of Korea
+- 📍 **Branch:** 511-514, 298, Beotkkot-ro, Geumcheon-gu, Seoul, Republic of Korea
+  
 ---
 **Crafted with ❤️ for maximum productivity.**
 
@@ -74,9 +86,6 @@ ClipsBox Pro boasts a powerful built-in OCR engine that supports text extraction
 ## 📥 Download & Installation
 You can always download the latest version of ClipsBox Pro from our Releases page.
 👉 **[Download Latest Release](../../releases/latest)**
-
-
-
 
 
  🚀 깃허브 릴리즈 노트 (풍성한 확장 버전)
